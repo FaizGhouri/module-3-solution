@@ -1,0 +1,122 @@
+/**
+ * CSS for Module 3 Assignment
+ */
+
+body {
+  font-family: 'Oxygen', sans-serif;
+  background-color: #fff;
+}
+
+/** HEADER **/
+#header-nav {
+  background-color: #d6d6d6;
+  border-radius: 0;
+  border: 0;
+  margin-bottom: 0;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.navbar-brand {
+  padding-top: 15px;
+}
+
+.navbar-brand a {
+  text-decoration: none;
+}
+
+.navbar-brand h1 {
+  /* Food, LLC */
+  font-family: 'Lora', serif;
+  color: #557c3e;
+  font-size: 1.5em;
+  text-transform: uppercase;
+  font-weight: bold;
+  text-shadow: 1px 1px 1px #222;
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: .75;
+}
+
+.navbar-header button.navbar-toggle,
+.navbar-header .icon-bar {
+  border: 1px solid #61122f;
+}
+
+.navbar-header button.navbar-toggle {
+  clear: both;
+  margin-top: -30px;
+}
+
+/* Navbar menu items (Chicken, Beef, Sushi) */
+#nav-list {
+  margin-top: 10px;
+  text-align: center;
+  background-color: #f1f1f1;
+  /* Distinguish dropdown */
+  border: 1px solid #e7e7e7;
+}
+
+#nav-list a {
+  color: #000;
+}
+
+#nav-list a:hover {
+  background-color: #e7e7e7;
+}
+
+.navbar-collapse {
+  border-top: 0;
+}
+
+/** MAIN CONTENT **/
+#page-heading {
+  margin-top: 25px;
+  margin-bottom: 25px;
+  font-weight: bold;
+  color: #000;
+}
+
+.menu-item-tile {
+  background-color: #999999;
+  /* Grey background as per instructions/common practice to distinguish */
+  margin-bottom: 15px;
+  padding: 15px;
+  border: 2px solid #000;
+  color: #fff;
+  overflow: hidden;
+  /* For float containment if needed, though rows handle it */
+}
+
+.menu-item-tile h3 {
+  font-weight: bold;
+  color: #000;
+  margin-top: 0;
+}
+
+.menu-item-tile p {
+  color: #000;
+  /* Text needs to be readable */
+}
+
+/* Specific background colors for variety if desired, 
+     but instructions just said "distinguish from rest". 
+     I'll keep them uniform grey with border/padding to distinguish. */
+
+/* Hover effect not required but nice to have */
+.menu-item-tile:hover {
+  background-color: #aaaaaa;
+}
+
+/* Back to Top Link */
+.menu-item-tile a {
+  color: #333;
+  text-decoration: underline;
+}
+
+/* Media Queries for fine tuning if needed */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1100px;
+  }
+}
